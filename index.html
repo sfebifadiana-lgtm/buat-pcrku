@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kamu Sayang Aku Gak?</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #ffe6eb;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        background: #fff;
+        padding: 25px;
+        border-radius: 15px;
+        text-align: center;
+        width: 320px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    img {
+        width: 150px;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    .btn-container {
+        position: relative;
+        height: 60px;
+    }
+
+    button {
+        padding: 10px 18px;
+        border: none;
+        border-radius: 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    #yes {
+        background: #ff4d6d;
+        color: white;
+        margin-right: 10px;
+    }
+
+    #no {
+        background: #ccc;
+        position: absolute;
+    }
+
+    .result {
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+
+<div class="container" id="questionBox">
+    <img src="sayang.gif">
+    <h2>Kamu Sayang Aku Gak?</h2>
+    </div class="btn-container">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+    </div>
+</div>
+        
+<div class="container result" id="resultBox">
+    <img src="sayang.gif">
+    <h2>Aku Dah Tau Kok</h2>
+    <p>Aku Juga Sayang Kamu</p>
+</div>
+
+<script>
+    const noBtn = document.getElementById("no");
+    const yesBtn = document.getElementById("yes");
+    const questionBox = document.getElementById("questionBox");
+    const resultBox = document.getElementById("resultBox");
+
+    noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * 200;
+        const y = Math.random() * 120;
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+        questionBox.style.display = "none";
+        resultBox.style.display = "block";
+    });
+</script>
+
+</body>
+</html>
+    
